@@ -1,6 +1,6 @@
-## 🌟 Welcome to ⭐ APK NATION ⭐ Digital Hub!
+## 🌟 Welcome to ⭐ COMPILLER25 ⭐ Digital Hub!
 
-I’m a passionate **Software Developer** specializing in **Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, Spring Boot, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
+I’m a passionate **Software Engineer** specializing in **Softwares, Web and Mobile Application Development**. I build modern, responsive, and user-focused applications using technologies such as **Angular, React, Django, FastAPI, Django, GraphQL, Flutter, and Android**. I’m passionate about solving real-world problems, learning emerging technologies, and contributing to the software development and open-source community.
 
 
 ---
@@ -100,8 +100,8 @@ More on my [repositories page](https://github.com/compiller25?tab=repositories).
 
 I'm always excited to collaborate with fellow developers, designers, and tech enthusiasts. Whether you want to contribute to my projects, discuss mobile development, or explore partnership opportunities, I'd love to hear from you!
 
-- **Email:** atanasikafuka@gmail.com
--  **Portfolio:** https://apknation.netlify.app/
+- **Email:** mwakasalasteven19@gmail.com
+-  **Portfolio:** https://seantechsolutions.site/
 -  **LinkedIn:** https://linkedin.com/in
 
 
