@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="500" height="204" viewBox="0 0 500 204" role="img" aria-labelledby="title desc">
+<title id="title">Hugo Billing</title>
+<desc id="desc">Choose a Wi-Fi plan and redeem a hotspot voucher. Java · Spring Boot · PostgreSQL. Open the repository.</desc>
+<defs>
+  <linearGradient id="bg" x2="1" y2=".25"><stop stop-color="#102f50"/><stop offset=".55" stop-color="#0b1c29"/><stop offset="1" stop-color="#091622"/></linearGradient>
+  <pattern id="grid" width="10" height="10" patternUnits="userSpaceOnUse"><path d="M0 10V0H10" stroke="#72c6ff" stroke-width=".8" fill="none" opacity=".19"/></pattern>
+  <radialGradient id="light"><stop stop-color="#72c6ff" stop-opacity=".17"/><stop offset="1" stop-color="#72c6ff" stop-opacity="0"/></radialGradient>
+</defs>
+<rect x="1" y="5" width="498" height="194" rx="22" fill="url(#bg)" stroke="#72c6ff" stroke-opacity=".44" stroke-width="1.5"/>
+<rect x="22" y="45" width="112" height="112" rx="19" fill="#06131e" stroke="#72c6ff" stroke-opacity=".36"/>
+<rect x="22" y="45" width="112" height="112" rx="19" fill="url(#grid)"/>
+<circle cx="78" cy="101" r="72" fill="url(#light)"/>
+<g transform="translate(29 52) scale(4.65)" fill="#72c6ff" shape-rendering="crispEdges">
+    <path d="M1 6h2V5h2V4h2V3h7v1h2v1h2v1h2v2h-2V7h-2V6h-2V5H7v1H5v1H3v1H1z"/>
+    <path d="M4 10V9h2V8h2V7h5v1h2v1h2v2h-2v-1h-2V9H8v1H6v1H4z"/>
+    <path d="M7 13v-1h2v-1h3v1h2v2h-2v-1H9v1H7zM9 16h3v3H9z" fill="#7cfae0"/>
+</g>
+<path d="M455 48l16-16m-15 0h15v15" stroke="#72c6ff" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<g font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <text x="154" y="58" font-size="29" font-weight="720" fill="#f2f8ff" letter-spacing="-.5">Hugo Billing</text>
+  <text x="154" y="94" font-size="21" fill="#c6d7e1">Choose a Wi-Fi plan and<tspan x="154" dy="27">redeem a hotspot voucher.</tspan></text>
+  <text x="154" y="163" font-size="18.5" font-weight="600" fill="#72c6ff">Java · Spring Boot · PostgreSQL</text>
+</g>
+</svg>

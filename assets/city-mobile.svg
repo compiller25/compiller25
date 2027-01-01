@@ -1,0 +1,473 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="426" viewBox="0 0 640 426" role="img" aria-labelledby="title desc">
+<title id="title">Contribution city · @compiller25</title><desc id="desc">106 contributions on 28 days in the 365 days to 1 Jan 2027. Peak of 12 on 5 Sept. Each tower is one active day.</desc>
+<defs>
+  <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#04252c"/><stop offset="1" stop-color="#023e3d"/></linearGradient>
+  <radialGradient id="pool" cx=".72" cy=".42" r=".61"><stop stop-color="#08c19b" stop-opacity=".22"/><stop offset="1" stop-color="#023044" stop-opacity="0"/></radialGradient>
+  <linearGradient id="edge" x2="1" y2=".65"><stop stop-color="#33877d"/><stop offset=".55" stop-color="#14474d"/><stop offset="1" stop-color="#1a6570"/></linearGradient>
+  <clipPath id="panel"><rect width="640" height="426" rx="25"/></clipPath>
+</defs>
+<g clip-path="url(#panel)" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif">
+  <rect width="100%" height="100%" fill="url(#base)"/>
+  <rect width="100%" height="100%" fill="url(#pool)"/>
+  <defs>
+    <g id="b0" transform="translate(0 -4)">
+  <path d="M-12.4 7.1l10.3 2.8v4l-10.3 -2.8Z" fill="#073c3f"/>
+  <path d="M-2.1 9.9l12.4 -7.1v4l-12.4 7.1Z" fill="#032d34"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#12645f" stroke="#25877d" stroke-width=".6"/>
+  
+  
+</g>
+<g id="b3" transform="translate(0 -54)">
+  <path d="M-12.4 7.1l10.3 2.8v54l-10.3 -2.8Z" fill="#07947e"/>
+  <path d="M-2.1 9.9l12.4 -7.1v54l-12.4 7.1Z" fill="#056b64"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#38e4b6" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v53" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b6" transform="translate(0 -72)">
+  <path d="M-12.4 7.1l10.3 2.8v72l-10.3 -2.8Z" fill="#0caa8d"/>
+  <path d="M-2.1 9.9l12.4 -7.1v72l-12.4 7.1Z" fill="#098176"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#77f9dc" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 69l7 2 M2 71l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v71" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b1" transform="translate(0 -36)">
+  <path d="M-12.4 7.1l10.3 2.8v36l-10.3 -2.8Z" fill="#07947e"/>
+  <path d="M-2.1 9.9l12.4 -7.1v36l-12.4 7.1Z" fill="#056b64"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#38e4b6" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v35" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b7" transform="translate(0 -77)">
+  <path d="M-12.4 7.1l10.3 2.8v77l-10.3 -2.8Z" fill="#12c4a8"/>
+  <path d="M-2.1 9.9l12.4 -7.1v77l-12.4 7.1Z" fill="#0c9187"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#c9fff4" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 69l7 2 M2 71l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 77l7 2 M2 79l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v76" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b2" transform="translate(0 -46)">
+  <path d="M-12.4 7.1l10.3 2.8v46l-10.3 -2.8Z" fill="#07947e"/>
+  <path d="M-2.1 9.9l12.4 -7.1v46l-12.4 7.1Z" fill="#056b64"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#38e4b6" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v45" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b4" transform="translate(0 -61)">
+  <path d="M-12.4 7.1l10.3 2.8v61l-10.3 -2.8Z" fill="#0caa8d"/>
+  <path d="M-2.1 9.9l12.4 -7.1v61l-12.4 7.1Z" fill="#098176"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#77f9dc" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v60" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b5" transform="translate(0 -67)">
+  <path d="M-12.4 7.1l10.3 2.8v67l-10.3 -2.8Z" fill="#0caa8d"/>
+  <path d="M-2.1 9.9l12.4 -7.1v67l-12.4 7.1Z" fill="#098176"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#77f9dc" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v66" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b8" transform="translate(0 -81)">
+  <path d="M-12.4 7.1l10.3 2.8v81l-10.3 -2.8Z" fill="#12c4a8"/>
+  <path d="M-2.1 9.9l12.4 -7.1v81l-12.4 7.1Z" fill="#0c9187"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#c9fff4" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 69l7 2 M2 71l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 77l7 2 M2 79l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v80" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b12" transform="translate(0 -97)">
+  <path d="M-12.4 7.1l10.3 2.8v97l-10.3 -2.8Z" fill="#12c4a8"/>
+  <path d="M-2.1 9.9l12.4 -7.1v97l-12.4 7.1Z" fill="#0c9187"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#c9fff4" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 69l7 2 M2 71l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 77l7 2 M2 79l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 85l7 2 M2 87l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 93l7 2 M2 95l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v96" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+<g id="b11" transform="translate(0 -93)">
+  <path d="M-12.4 7.1l10.3 2.8v93l-10.3 -2.8Z" fill="#12c4a8"/>
+  <path d="M-2.1 9.9l12.4 -7.1v93l-12.4 7.1Z" fill="#0c9187"/>
+  <path d="M0 0l10.3 2.8l-12.4 7.1l-10.3 -2.8Z" fill="#c9fff4" stroke="#acfff1" stroke-width=".6"/>
+  <path d="M-10 13l7 2 M2 15l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 21l7 2 M2 23l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 29l7 2 M2 31l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 37l7 2 M2 39l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 45l7 2 M2 47l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 53l7 2 M2 55l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 61l7 2 M2 63l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 69l7 2 M2 71l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 77l7 2 M2 79l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 85l7 2 M2 87l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/><path d="M-10 93l7 2 M2 95l8 -4.5" stroke="#a9ffef" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="2 1.6"/>
+  <path d="M-2.1 10v92" stroke="#affff2" stroke-opacity=".55"/>
+</g>
+    <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="3" cy="3" r=".9" fill="#87edce" opacity=".15"/></pattern>
+    <filter id="soft"><feGaussianBlur stdDeviation="7"/></filter>
+  </defs>
+  <rect width="100%" height="100%" fill="url(#dots)"/>
+  <g transform="translate(105 223) scale(.86)">
+    <path d="M0 0l596.25 161.65l-95.2 54.6l-596.25 -161.65Z" transform="translate(0 7)" fill="#001518" opacity=".69" filter="url(#soft)"/>
+    <g filter="url(#soft)" fill="#40ffbf" opacity=".24">
+      <ellipse cx="-29.55" cy="-22.55" rx="13" ry="8"/><ellipse cx="76.4" cy="-34.61" rx="13" ry="8"/><ellipse cx="62.8" cy="-9" rx="13" ry="8"/><ellipse cx="87.65" cy="4.42" rx="13" ry="8"/><ellipse cx="74.05" cy="-5.95" rx="13" ry="8"/><ellipse cx="85.3" cy="-25.58" rx="13" ry="8"/><ellipse cx="135" cy="-4.51" rx="13" ry="8"/><ellipse cx="-2.85" cy="12.5" rx="13" ry="8"/><ellipse cx="58.1" cy="6.05" rx="13" ry="8"/><ellipse cx="166.4" cy="25.77" rx="13" ry="8"/><ellipse cx="53.4" cy="52.57" rx="13" ry="8"/><ellipse cx="98.4" cy="34.09" rx="13" ry="8"/><ellipse cx="292.5" cy="38.19" rx="13" ry="8"/><ellipse cx="188.4" cy="48.32" rx="13" ry="8"/><ellipse cx="199.65" cy="92.22" rx="13" ry="8"/><ellipse cx="328.1" cy="93.79" rx="13" ry="8"/><ellipse cx="377.8" cy="94.57" rx="13" ry="8"/><ellipse cx="413.9" cy="92.87" rx="13" ry="8"/><ellipse cx="325.75" cy="78.94" rx="13" ry="8"/><ellipse cx="350.6" cy="64.78" rx="13" ry="8"/><ellipse cx="425.15" cy="85.64" rx="13" ry="8"/><ellipse cx="312.15" cy="61.55" rx="13" ry="8"/><ellipse cx="447.65" cy="91.74" rx="13" ry="8"/><ellipse cx="501.55" cy="109.95" rx="13" ry="8"/><ellipse cx="487.95" cy="135.92" rx="13" ry="8"/><ellipse cx="499.2" cy="108.29" rx="13" ry="8"/><ellipse cx="447.15" cy="101.81" rx="13" ry="8"/><ellipse cx="557.8" cy="133.09" rx="13" ry="8"/>
+    </g>
+    <path d="M0 0l596.25 161.65l-95.2 54.6l-596.25 -161.65Z" fill="#062b31" stroke="#22776d" stroke-width="1"/>
+    <use x="11.25" y="3.05" xlink:href="#b0"></use>
+<use x="-2.35" y="10.85" xlink:href="#b0"></use>
+<use x="22.5" y="6.1" xlink:href="#b0"></use>
+<use x="-15.95" y="18.65" xlink:href="#b0"></use>
+<use x="8.9" y="13.9" xlink:href="#b0"></use>
+<use x="33.75" y="9.15" xlink:href="#b0"></use>
+<use x="-29.55" y="26.45" xlink:href="#b3"><title>2026-01-07 · 3</title></use>
+<use x="-4.7" y="21.7" xlink:href="#b0"></use>
+<use x="20.15" y="16.95" xlink:href="#b0"></use>
+<use x="45" y="12.2" xlink:href="#b0"></use>
+<use x="-68" y="39" xlink:href="#b0"></use>
+<use x="-43.15" y="34.25" xlink:href="#b0"></use>
+<use x="-18.3" y="29.5" xlink:href="#b0"></use>
+<use x="6.55" y="24.75" xlink:href="#b0"></use>
+<use x="31.4" y="20" xlink:href="#b0"></use>
+<use x="56.25" y="15.25" xlink:href="#b0"></use>
+<use x="-81.6" y="46.8" xlink:href="#b0"></use>
+<use x="-56.75" y="42.05" xlink:href="#b0"></use>
+<use x="-31.9" y="37.3" xlink:href="#b0"></use>
+<use x="-7.05" y="32.55" xlink:href="#b0"></use>
+<use x="17.8" y="27.8" xlink:href="#b0"></use>
+<use x="42.65" y="23.05" xlink:href="#b0"></use>
+<use x="67.5" y="18.3" xlink:href="#b0"></use>
+<use x="-70.35" y="49.85" xlink:href="#b0"></use>
+<use x="-45.5" y="45.1" xlink:href="#b0"></use>
+<use x="-20.65" y="40.35" xlink:href="#b0"></use>
+<use x="4.2" y="35.6" xlink:href="#b0"></use>
+<use x="29.05" y="30.85" xlink:href="#b0"></use>
+<use x="53.9" y="26.1" xlink:href="#b0"></use>
+<use x="78.75" y="21.35" xlink:href="#b0"></use>
+<use x="-59.1" y="52.9" xlink:href="#b0"></use>
+<use x="-34.25" y="48.15" xlink:href="#b0"></use>
+<use x="-9.4" y="43.4" xlink:href="#b0"></use>
+<use x="15.45" y="38.65" xlink:href="#b0"></use>
+<use x="40.3" y="33.9" xlink:href="#b0"></use>
+<use x="65.15" y="29.15" xlink:href="#b0"></use>
+<use x="90" y="24.4" xlink:href="#b0"></use>
+<use x="-47.85" y="55.95" xlink:href="#b0"></use>
+<use x="-23" y="51.2" xlink:href="#b0"></use>
+<use x="1.85" y="46.45" xlink:href="#b0"></use>
+<use x="26.7" y="41.7" xlink:href="#b0"></use>
+<use x="51.55" y="36.95" xlink:href="#b0"></use>
+<use x="76.4" y="32.2" xlink:href="#b6"><title>2026-02-23 · 6</title></use>
+<use x="101.25" y="27.45" xlink:href="#b0"></use>
+<use x="-36.6" y="59" xlink:href="#b0"></use>
+<use x="-11.75" y="54.25" xlink:href="#b0"></use>
+<use x="13.1" y="49.5" xlink:href="#b0"></use>
+<use x="37.95" y="44.75" xlink:href="#b0"></use>
+<use x="62.8" y="40" xlink:href="#b3"><title>2026-02-24 · 3</title></use>
+<use x="87.65" y="35.25" xlink:href="#b1"><title>2026-03-02 · 1</title></use>
+<use x="112.5" y="30.5" xlink:href="#b0"></use>
+<use x="-25.35" y="62.05" xlink:href="#b0"></use>
+<use x="-0.5" y="57.3" xlink:href="#b0"></use>
+<use x="24.35" y="52.55" xlink:href="#b0"></use>
+<use x="49.2" y="47.8" xlink:href="#b0"></use>
+<use x="74.05" y="43.05" xlink:href="#b3"><title>2026-03-03 · 3</title></use>
+<use x="98.9" y="38.3" xlink:href="#b0"></use>
+<use x="123.75" y="33.55" xlink:href="#b0"></use>
+<use x="-14.1" y="65.1" xlink:href="#b0"></use>
+<use x="10.75" y="60.35" xlink:href="#b0"></use>
+<use x="35.6" y="55.6" xlink:href="#b0"></use>
+<use x="60.45" y="50.85" xlink:href="#b0"></use>
+<use x="85.3" y="46.1" xlink:href="#b7"><title>2026-03-10 · 7</title></use>
+<use x="110.15" y="41.35" xlink:href="#b0"></use>
+<use x="135" y="36.6" xlink:href="#b2"><title>2026-03-22 · 2</title></use>
+<use x="-2.85" y="68.15" xlink:href="#b4"><title>2026-02-21 · 4</title></use>
+<use x="22" y="63.4" xlink:href="#b0"></use>
+<use x="46.85" y="58.65" xlink:href="#b0"></use>
+<use x="71.7" y="53.9" xlink:href="#b0"></use>
+<use x="96.55" y="49.15" xlink:href="#b0"></use>
+<use x="121.4" y="44.4" xlink:href="#b0"></use>
+<use x="146.25" y="39.65" xlink:href="#b0"></use>
+<use x="8.4" y="71.2" xlink:href="#b0"></use>
+<use x="33.25" y="66.45" xlink:href="#b0"></use>
+<use x="58.1" y="61.7" xlink:href="#b4"><title>2026-03-12 · 4</title></use>
+<use x="82.95" y="56.95" xlink:href="#b0"></use>
+<use x="107.8" y="52.2" xlink:href="#b0"></use>
+<use x="132.65" y="47.45" xlink:href="#b0"></use>
+<use x="157.5" y="42.7" xlink:href="#b0"></use>
+<use x="19.65" y="74.25" xlink:href="#b0"></use>
+<use x="44.5" y="69.5" xlink:href="#b0"></use>
+<use x="69.35" y="64.75" xlink:href="#b0"></use>
+<use x="94.2" y="60" xlink:href="#b0"></use>
+<use x="119.05" y="55.25" xlink:href="#b0"></use>
+<use x="143.9" y="50.5" xlink:href="#b0"></use>
+<use x="168.75" y="45.75" xlink:href="#b0"></use>
+<use x="30.9" y="77.3" xlink:href="#b0"></use>
+<use x="55.75" y="72.55" xlink:href="#b0"></use>
+<use x="80.6" y="67.8" xlink:href="#b0"></use>
+<use x="105.45" y="63.05" xlink:href="#b0"></use>
+<use x="130.3" y="58.3" xlink:href="#b0"></use>
+<use x="155.15" y="53.55" xlink:href="#b0"></use>
+<use x="180" y="48.8" xlink:href="#b0"></use>
+<use x="42.15" y="80.35" xlink:href="#b0"></use>
+<use x="67" y="75.6" xlink:href="#b0"></use>
+<use x="91.85" y="70.85" xlink:href="#b0"></use>
+<use x="116.7" y="66.1" xlink:href="#b0"></use>
+<use x="141.55" y="61.35" xlink:href="#b0"></use>
+<use x="166.4" y="56.6" xlink:href="#b1"><title>2026-04-20 · 1</title></use>
+<use x="191.25" y="51.85" xlink:href="#b0"></use>
+<use x="53.4" y="83.4" xlink:href="#b1"><title>2026-03-28 · 1</title></use>
+<use x="78.25" y="78.65" xlink:href="#b0"></use>
+<use x="103.1" y="73.9" xlink:href="#b0"></use>
+<use x="127.95" y="69.15" xlink:href="#b0"></use>
+<use x="152.8" y="64.4" xlink:href="#b0"></use>
+<use x="177.65" y="59.65" xlink:href="#b0"></use>
+<use x="202.5" y="54.9" xlink:href="#b0"></use>
+<use x="64.65" y="86.45" xlink:href="#b0"></use>
+<use x="89.5" y="81.7" xlink:href="#b0"></use>
+<use x="114.35" y="76.95" xlink:href="#b0"></use>
+<use x="139.2" y="72.2" xlink:href="#b0"></use>
+<use x="164.05" y="67.45" xlink:href="#b0"></use>
+<use x="188.9" y="62.7" xlink:href="#b0"></use>
+<use x="213.75" y="57.95" xlink:href="#b0"></use>
+<use x="75.9" y="89.5" xlink:href="#b0"></use>
+<use x="100.75" y="84.75" xlink:href="#b0"></use>
+<use x="125.6" y="80" xlink:href="#b0"></use>
+<use x="150.45" y="75.25" xlink:href="#b0"></use>
+<use x="175.3" y="70.5" xlink:href="#b0"></use>
+<use x="200.15" y="65.75" xlink:href="#b0"></use>
+<use x="225" y="61" xlink:href="#b0"></use>
+<use x="87.15" y="92.55" xlink:href="#b0"></use>
+<use x="112" y="87.8" xlink:href="#b0"></use>
+<use x="136.85" y="83.05" xlink:href="#b0"></use>
+<use x="161.7" y="78.3" xlink:href="#b0"></use>
+<use x="186.55" y="73.55" xlink:href="#b0"></use>
+<use x="211.4" y="68.8" xlink:href="#b0"></use>
+<use x="236.25" y="64.05" xlink:href="#b0"></use>
+<use x="98.4" y="95.6" xlink:href="#b5"><title>2026-04-25 · 5</title></use>
+<use x="123.25" y="90.85" xlink:href="#b0"></use>
+<use x="148.1" y="86.1" xlink:href="#b0"></use>
+<use x="172.95" y="81.35" xlink:href="#b0"></use>
+<use x="197.8" y="76.6" xlink:href="#b0"></use>
+<use x="222.65" y="71.85" xlink:href="#b0"></use>
+<use x="247.5" y="67.1" xlink:href="#b0"></use>
+<use x="109.65" y="98.65" xlink:href="#b0"></use>
+<use x="134.5" y="93.9" xlink:href="#b0"></use>
+<use x="159.35" y="89.15" xlink:href="#b0"></use>
+<use x="184.2" y="84.4" xlink:href="#b0"></use>
+<use x="209.05" y="79.65" xlink:href="#b0"></use>
+<use x="233.9" y="74.9" xlink:href="#b0"></use>
+<use x="258.75" y="70.15" xlink:href="#b0"></use>
+<use x="120.9" y="101.7" xlink:href="#b0"></use>
+<use x="145.75" y="96.95" xlink:href="#b0"></use>
+<use x="170.6" y="92.2" xlink:href="#b0"></use>
+<use x="195.45" y="87.45" xlink:href="#b0"></use>
+<use x="220.3" y="82.7" xlink:href="#b0"></use>
+<use x="245.15" y="77.95" xlink:href="#b0"></use>
+<use x="270" y="73.2" xlink:href="#b0"></use>
+<use x="132.15" y="104.75" xlink:href="#b0"></use>
+<use x="157" y="100" xlink:href="#b0"></use>
+<use x="181.85" y="95.25" xlink:href="#b0"></use>
+<use x="206.7" y="90.5" xlink:href="#b0"></use>
+<use x="231.55" y="85.75" xlink:href="#b0"></use>
+<use x="256.4" y="81" xlink:href="#b0"></use>
+<use x="281.25" y="76.25" xlink:href="#b0"></use>
+<use x="143.4" y="107.8" xlink:href="#b0"></use>
+<use x="168.25" y="103.05" xlink:href="#b0"></use>
+<use x="193.1" y="98.3" xlink:href="#b0"></use>
+<use x="217.95" y="93.55" xlink:href="#b0"></use>
+<use x="242.8" y="88.8" xlink:href="#b0"></use>
+<use x="267.65" y="84.05" xlink:href="#b0"></use>
+<use x="292.5" y="79.3" xlink:href="#b2"><title>2026-06-28 · 2</title></use>
+<use x="154.65" y="110.85" xlink:href="#b0"></use>
+<use x="179.5" y="106.1" xlink:href="#b0"></use>
+<use x="204.35" y="101.35" xlink:href="#b0"></use>
+<use x="229.2" y="96.6" xlink:href="#b0"></use>
+<use x="254.05" y="91.85" xlink:href="#b0"></use>
+<use x="278.9" y="87.1" xlink:href="#b0"></use>
+<use x="303.75" y="82.35" xlink:href="#b0"></use>
+<use x="165.9" y="113.9" xlink:href="#b0"></use>
+<use x="190.75" y="109.15" xlink:href="#b0"></use>
+<use x="215.6" y="104.4" xlink:href="#b0"></use>
+<use x="240.45" y="99.65" xlink:href="#b0"></use>
+<use x="265.3" y="94.9" xlink:href="#b0"></use>
+<use x="290.15" y="90.15" xlink:href="#b0"></use>
+<use x="315" y="85.4" xlink:href="#b0"></use>
+<use x="177.15" y="116.95" xlink:href="#b0"></use>
+<use x="202" y="112.2" xlink:href="#b0"></use>
+<use x="226.85" y="107.45" xlink:href="#b0"></use>
+<use x="251.7" y="102.7" xlink:href="#b0"></use>
+<use x="276.55" y="97.95" xlink:href="#b0"></use>
+<use x="301.4" y="93.2" xlink:href="#b0"></use>
+<use x="326.25" y="88.45" xlink:href="#b0"></use>
+<use x="188.4" y="120" xlink:href="#b7"><title>2026-06-20 · 7</title></use>
+<use x="213.25" y="115.25" xlink:href="#b0"></use>
+<use x="238.1" y="110.5" xlink:href="#b0"></use>
+<use x="262.95" y="105.75" xlink:href="#b0"></use>
+<use x="287.8" y="101" xlink:href="#b0"></use>
+<use x="312.65" y="96.25" xlink:href="#b0"></use>
+<use x="337.5" y="91.5" xlink:href="#b0"></use>
+<use x="199.65" y="123.05" xlink:href="#b1"><title>2026-06-27 · 1</title></use>
+<use x="224.5" y="118.3" xlink:href="#b0"></use>
+<use x="249.35" y="113.55" xlink:href="#b0"></use>
+<use x="274.2" y="108.8" xlink:href="#b0"></use>
+<use x="299.05" y="104.05" xlink:href="#b0"></use>
+<use x="323.9" y="99.3" xlink:href="#b0"></use>
+<use x="348.75" y="94.55" xlink:href="#b0"></use>
+<use x="210.9" y="126.1" xlink:href="#b0"></use>
+<use x="235.75" y="121.35" xlink:href="#b0"></use>
+<use x="260.6" y="116.6" xlink:href="#b0"></use>
+<use x="285.45" y="111.85" xlink:href="#b0"></use>
+<use x="310.3" y="107.1" xlink:href="#b0"></use>
+<use x="335.15" y="102.35" xlink:href="#b0"></use>
+<use x="360" y="97.6" xlink:href="#b0"></use>
+<use x="222.15" y="129.15" xlink:href="#b0"></use>
+<use x="247" y="124.4" xlink:href="#b0"></use>
+<use x="271.85" y="119.65" xlink:href="#b0"></use>
+<use x="296.7" y="114.9" xlink:href="#b0"></use>
+<use x="321.55" y="110.15" xlink:href="#b0"></use>
+<use x="346.4" y="105.4" xlink:href="#b0"></use>
+<use x="371.25" y="100.65" xlink:href="#b0"></use>
+<use x="233.4" y="132.2" xlink:href="#b0"></use>
+<use x="258.25" y="127.45" xlink:href="#b0"></use>
+<use x="283.1" y="122.7" xlink:href="#b0"></use>
+<use x="307.95" y="117.95" xlink:href="#b0"></use>
+<use x="332.8" y="113.2" xlink:href="#b0"></use>
+<use x="357.65" y="108.45" xlink:href="#b0"></use>
+<use x="382.5" y="103.7" xlink:href="#b0"></use>
+<use x="244.65" y="135.25" xlink:href="#b0"></use>
+<use x="269.5" y="130.5" xlink:href="#b0"></use>
+<use x="294.35" y="125.75" xlink:href="#b0"></use>
+<use x="319.2" y="121" xlink:href="#b0"></use>
+<use x="344.05" y="116.25" xlink:href="#b0"></use>
+<use x="368.9" y="111.5" xlink:href="#b0"></use>
+<use x="393.75" y="106.75" xlink:href="#b0"></use>
+<use x="255.9" y="138.3" xlink:href="#b0"></use>
+<use x="280.75" y="133.55" xlink:href="#b0"></use>
+<use x="305.6" y="128.8" xlink:href="#b0"></use>
+<use x="330.45" y="124.05" xlink:href="#b0"></use>
+<use x="355.3" y="119.3" xlink:href="#b0"></use>
+<use x="380.15" y="114.55" xlink:href="#b0"></use>
+<use x="405" y="109.8" xlink:href="#b0"></use>
+<use x="267.15" y="141.35" xlink:href="#b0"></use>
+<use x="292" y="136.6" xlink:href="#b0"></use>
+<use x="316.85" y="131.85" xlink:href="#b0"></use>
+<use x="341.7" y="127.1" xlink:href="#b0"></use>
+<use x="366.55" y="122.35" xlink:href="#b0"></use>
+<use x="391.4" y="117.6" xlink:href="#b0"></use>
+<use x="416.25" y="112.85" xlink:href="#b0"></use>
+<use x="278.4" y="144.4" xlink:href="#b0"></use>
+<use x="303.25" y="139.65" xlink:href="#b0"></use>
+<use x="328.1" y="134.9" xlink:href="#b2"><title>2026-08-27 · 2</title></use>
+<use x="352.95" y="130.15" xlink:href="#b0"></use>
+<use x="377.8" y="125.4" xlink:href="#b1"><title>2026-09-08 · 1</title></use>
+<use x="402.65" y="120.65" xlink:href="#b0"></use>
+<use x="427.5" y="115.9" xlink:href="#b0"></use>
+<use x="289.65" y="147.45" xlink:href="#b0"></use>
+<use x="314.5" y="142.7" xlink:href="#b0"></use>
+<use x="339.35" y="137.95" xlink:href="#b0"></use>
+<use x="364.2" y="133.2" xlink:href="#b0"></use>
+<use x="389.05" y="128.45" xlink:href="#b0"></use>
+<use x="413.9" y="123.7" xlink:href="#b1"><title>2026-09-21 · 1</title></use>
+<use x="438.75" y="118.95" xlink:href="#b0"></use>
+<use x="300.9" y="150.5" xlink:href="#b0"></use>
+<use x="325.75" y="145.75" xlink:href="#b6"><title>2026-09-04 · 6</title></use>
+<use x="350.6" y="141" xlink:href="#b8"><title>2026-09-10 · 8</title></use>
+<use x="375.45" y="136.25" xlink:href="#b0"></use>
+<use x="400.3" y="131.5" xlink:href="#b0"></use>
+<use x="425.15" y="126.75" xlink:href="#b2"><title>2026-09-28 · 2</title></use>
+<use x="450" y="122" xlink:href="#b0"></use>
+<use x="312.15" y="153.55" xlink:href="#b12"><title>2026-09-05 · 12</title></use>
+<use x="337" y="148.8" xlink:href="#b0"></use>
+<use x="361.85" y="144.05" xlink:href="#b0"></use>
+<use x="386.7" y="139.3" xlink:href="#b0"></use>
+<use x="411.55" y="134.55" xlink:href="#b0"></use>
+<use x="436.4" y="129.8" xlink:href="#b0"></use>
+<use x="461.25" y="125.05" xlink:href="#b0"></use>
+<use x="323.4" y="156.6" xlink:href="#b0"></use>
+<use x="348.25" y="151.85" xlink:href="#b0"></use>
+<use x="373.1" y="147.1" xlink:href="#b0"></use>
+<use x="397.95" y="142.35" xlink:href="#b0"></use>
+<use x="422.8" y="137.6" xlink:href="#b0"></use>
+<use x="447.65" y="132.85" xlink:href="#b2"><title>2026-10-12 · 2</title></use>
+<use x="472.5" y="128.1" xlink:href="#b0"></use>
+<use x="334.65" y="159.65" xlink:href="#b0"></use>
+<use x="359.5" y="154.9" xlink:href="#b0"></use>
+<use x="384.35" y="150.15" xlink:href="#b0"></use>
+<use x="409.2" y="145.4" xlink:href="#b0"></use>
+<use x="434.05" y="140.65" xlink:href="#b0"></use>
+<use x="458.9" y="135.9" xlink:href="#b0"></use>
+<use x="483.75" y="131.15" xlink:href="#b0"></use>
+<use x="345.9" y="162.7" xlink:href="#b0"></use>
+<use x="370.75" y="157.95" xlink:href="#b0"></use>
+<use x="395.6" y="153.2" xlink:href="#b0"></use>
+<use x="420.45" y="148.45" xlink:href="#b0"></use>
+<use x="445.3" y="143.7" xlink:href="#b0"></use>
+<use x="470.15" y="138.95" xlink:href="#b0"></use>
+<use x="495" y="134.2" xlink:href="#b0"></use>
+<use x="357.15" y="165.75" xlink:href="#b0"></use>
+<use x="382" y="161" xlink:href="#b0"></use>
+<use x="406.85" y="156.25" xlink:href="#b0"></use>
+<use x="431.7" y="151.5" xlink:href="#b0"></use>
+<use x="456.55" y="146.75" xlink:href="#b0"></use>
+<use x="481.4" y="142" xlink:href="#b0"></use>
+<use x="506.25" y="137.25" xlink:href="#b0"></use>
+<use x="368.4" y="168.8" xlink:href="#b0"></use>
+<use x="393.25" y="164.05" xlink:href="#b0"></use>
+<use x="418.1" y="159.3" xlink:href="#b0"></use>
+<use x="442.95" y="154.55" xlink:href="#b0"></use>
+<use x="467.8" y="149.8" xlink:href="#b0"></use>
+<use x="492.65" y="145.05" xlink:href="#b0"></use>
+<use x="517.5" y="140.3" xlink:href="#b0"></use>
+<use x="379.65" y="171.85" xlink:href="#b0"></use>
+<use x="404.5" y="167.1" xlink:href="#b0"></use>
+<use x="429.35" y="162.35" xlink:href="#b0"></use>
+<use x="454.2" y="157.6" xlink:href="#b0"></use>
+<use x="479.05" y="152.85" xlink:href="#b0"></use>
+<use x="503.9" y="148.1" xlink:href="#b0"></use>
+<use x="528.75" y="143.35" xlink:href="#b0"></use>
+<use x="390.9" y="174.9" xlink:href="#b0"></use>
+<use x="415.75" y="170.15" xlink:href="#b0"></use>
+<use x="440.6" y="165.4" xlink:href="#b0"></use>
+<use x="465.45" y="160.65" xlink:href="#b0"></use>
+<use x="490.3" y="155.9" xlink:href="#b0"></use>
+<use x="515.15" y="151.15" xlink:href="#b0"></use>
+<use x="540" y="146.4" xlink:href="#b0"></use>
+<use x="402.15" y="177.95" xlink:href="#b0"></use>
+<use x="427" y="173.2" xlink:href="#b0"></use>
+<use x="451.85" y="168.45" xlink:href="#b0"></use>
+<use x="476.7" y="163.7" xlink:href="#b0"></use>
+<use x="501.55" y="158.95" xlink:href="#b3"><title>2026-11-24 · 3</title></use>
+<use x="526.4" y="154.2" xlink:href="#b0"></use>
+<use x="551.25" y="149.45" xlink:href="#b0"></use>
+<use x="413.4" y="181" xlink:href="#b0"></use>
+<use x="438.25" y="176.25" xlink:href="#b0"></use>
+<use x="463.1" y="171.5" xlink:href="#b0"></use>
+<use x="487.95" y="166.75" xlink:href="#b1"><title>2026-11-25 · 1</title></use>
+<use x="512.8" y="162" xlink:href="#b0"></use>
+<use x="537.65" y="157.25" xlink:href="#b0"></use>
+<use x="562.5" y="152.5" xlink:href="#b0"></use>
+<use x="424.65" y="184.05" xlink:href="#b0"></use>
+<use x="449.5" y="179.3" xlink:href="#b0"></use>
+<use x="474.35" y="174.55" xlink:href="#b0"></use>
+<use x="499.2" y="169.8" xlink:href="#b5"><title>2026-12-02 · 5</title></use>
+<use x="524.05" y="165.05" xlink:href="#b0"></use>
+<use x="548.9" y="160.3" xlink:href="#b0"></use>
+<use x="573.75" y="155.55" xlink:href="#b0"></use>
+<use x="435.9" y="187.1" xlink:href="#b0"></use>
+<use x="460.75" y="182.35" xlink:href="#b0"></use>
+<use x="485.6" y="177.6" xlink:href="#b0"></use>
+<use x="510.45" y="172.85" xlink:href="#b0"></use>
+<use x="535.3" y="168.1" xlink:href="#b0"></use>
+<use x="560.15" y="163.35" xlink:href="#b0"></use>
+<use x="585" y="158.6" xlink:href="#b0"></use>
+<use x="447.15" y="190.15" xlink:href="#b11"><title>2026-11-28 · 11</title></use>
+<use x="472" y="185.4" xlink:href="#b0"></use>
+<use x="496.85" y="180.65" xlink:href="#b0"></use>
+<use x="521.7" y="175.9" xlink:href="#b0"></use>
+<use x="546.55" y="171.15" xlink:href="#b0"></use>
+<use x="571.4" y="166.4" xlink:href="#b0"></use>
+<use x="458.4" y="193.2" xlink:href="#b0"></use>
+<use x="483.25" y="188.45" xlink:href="#b0"></use>
+<use x="508.1" y="183.7" xlink:href="#b0"></use>
+<use x="532.95" y="178.95" xlink:href="#b0"></use>
+<use x="557.8" y="174.2" xlink:href="#b2"><title>2026-12-29 · 2</title></use>
+<use x="469.65" y="196.25" xlink:href="#b0"></use>
+<use x="494.5" y="191.5" xlink:href="#b0"></use>
+<use x="519.35" y="186.75" xlink:href="#b0"></use>
+<use x="544.2" y="182" xlink:href="#b0"></use>
+<use x="480.9" y="199.3" xlink:href="#b0"></use>
+<use x="505.75" y="194.55" xlink:href="#b0"></use>
+<use x="530.6" y="189.8" xlink:href="#b0"></use>
+<use x="492.15" y="202.35" xlink:href="#b0"></use>
+<use x="517" y="197.6" xlink:href="#b0"></use>
+  </g>
+  <text x="29" y="47" font-size="23" fill="#8efde0" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="2.4">CONTRIBUTION CITY</text>
+  <text x="26" y="119" font-size="70" fill="#a4ffdf" font-weight="740" >106</text>
+  <text x="29" y="155" font-size="23" fill="#c0e9e5" font-weight="500" >contributions in 365 days</text>
+  <text x="610" y="81" font-size="24" fill="#edfffa" font-weight="650" text-anchor="end">28 active days</text>
+  <text x="610" y="119" font-size="23" fill="#b1e7db" font-weight="500" text-anchor="end">Peak of 12 on 5 Sept</text>
+</g>
+<rect x="1" y="1" width="638" height="424" rx="24" stroke="url(#edge)" stroke-width="2" fill="none"/>
+</svg>
