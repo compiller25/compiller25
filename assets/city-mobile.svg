@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="640" height="426" viewBox="0 0 640 426" role="img" aria-labelledby="title desc">
-<title id="title">Contribution city · @compiller25</title><desc id="desc">106 contributions on 28 days in the 365 days to 1 Jan 2027. Peak of 12 on 5 Sept. Each tower is one active day.</desc>
+<title id="title">Contribution city · @compiller25</title><desc id="desc">107 contributions on 29 days in the 365 days to 1 Jan 2027. Peak of 12 on 5 Sept. Each tower is one active day.</desc>
 <defs>
   <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#04252c"/><stop offset="1" stop-color="#023e3d"/></linearGradient>
   <radialGradient id="pool" cx=".72" cy=".42" r=".61"><stop stop-color="#08c19b" stop-opacity=".22"/><stop offset="1" stop-color="#023044" stop-opacity="0"/></radialGradient>
@@ -94,7 +94,7 @@
   <g transform="translate(105 223) scale(.86)">
     <path d="M0 0l596.25 161.65l-95.2 54.6l-596.25 -161.65Z" transform="translate(0 7)" fill="#001518" opacity=".69" filter="url(#soft)"/>
     <g filter="url(#soft)" fill="#40ffbf" opacity=".24">
-      <ellipse cx="-29.55" cy="-22.55" rx="13" ry="8"/><ellipse cx="76.4" cy="-34.61" rx="13" ry="8"/><ellipse cx="62.8" cy="-9" rx="13" ry="8"/><ellipse cx="87.65" cy="4.42" rx="13" ry="8"/><ellipse cx="74.05" cy="-5.95" rx="13" ry="8"/><ellipse cx="85.3" cy="-25.58" rx="13" ry="8"/><ellipse cx="135" cy="-4.51" rx="13" ry="8"/><ellipse cx="-2.85" cy="12.5" rx="13" ry="8"/><ellipse cx="58.1" cy="6.05" rx="13" ry="8"/><ellipse cx="166.4" cy="25.77" rx="13" ry="8"/><ellipse cx="53.4" cy="52.57" rx="13" ry="8"/><ellipse cx="98.4" cy="34.09" rx="13" ry="8"/><ellipse cx="292.5" cy="38.19" rx="13" ry="8"/><ellipse cx="188.4" cy="48.32" rx="13" ry="8"/><ellipse cx="199.65" cy="92.22" rx="13" ry="8"/><ellipse cx="328.1" cy="93.79" rx="13" ry="8"/><ellipse cx="377.8" cy="94.57" rx="13" ry="8"/><ellipse cx="413.9" cy="92.87" rx="13" ry="8"/><ellipse cx="325.75" cy="78.94" rx="13" ry="8"/><ellipse cx="350.6" cy="64.78" rx="13" ry="8"/><ellipse cx="425.15" cy="85.64" rx="13" ry="8"/><ellipse cx="312.15" cy="61.55" rx="13" ry="8"/><ellipse cx="447.65" cy="91.74" rx="13" ry="8"/><ellipse cx="501.55" cy="109.95" rx="13" ry="8"/><ellipse cx="487.95" cy="135.92" rx="13" ry="8"/><ellipse cx="499.2" cy="108.29" rx="13" ry="8"/><ellipse cx="447.15" cy="101.81" rx="13" ry="8"/><ellipse cx="557.8" cy="133.09" rx="13" ry="8"/>
+      <ellipse cx="-29.55" cy="-22.55" rx="13" ry="8"/><ellipse cx="76.4" cy="-34.61" rx="13" ry="8"/><ellipse cx="62.8" cy="-9" rx="13" ry="8"/><ellipse cx="87.65" cy="4.42" rx="13" ry="8"/><ellipse cx="74.05" cy="-5.95" rx="13" ry="8"/><ellipse cx="85.3" cy="-25.58" rx="13" ry="8"/><ellipse cx="135" cy="-4.51" rx="13" ry="8"/><ellipse cx="-2.85" cy="12.5" rx="13" ry="8"/><ellipse cx="58.1" cy="6.05" rx="13" ry="8"/><ellipse cx="166.4" cy="25.77" rx="13" ry="8"/><ellipse cx="53.4" cy="52.57" rx="13" ry="8"/><ellipse cx="98.4" cy="34.09" rx="13" ry="8"/><ellipse cx="292.5" cy="38.19" rx="13" ry="8"/><ellipse cx="188.4" cy="48.32" rx="13" ry="8"/><ellipse cx="199.65" cy="92.22" rx="13" ry="8"/><ellipse cx="328.1" cy="93.79" rx="13" ry="8"/><ellipse cx="377.8" cy="94.57" rx="13" ry="8"/><ellipse cx="413.9" cy="92.87" rx="13" ry="8"/><ellipse cx="325.75" cy="78.94" rx="13" ry="8"/><ellipse cx="350.6" cy="64.78" rx="13" ry="8"/><ellipse cx="425.15" cy="85.64" rx="13" ry="8"/><ellipse cx="312.15" cy="61.55" rx="13" ry="8"/><ellipse cx="447.65" cy="91.74" rx="13" ry="8"/><ellipse cx="501.55" cy="109.95" rx="13" ry="8"/><ellipse cx="487.95" cy="135.92" rx="13" ry="8"/><ellipse cx="499.2" cy="108.29" rx="13" ry="8"/><ellipse cx="447.15" cy="101.81" rx="13" ry="8"/><ellipse cx="557.8" cy="133.09" rx="13" ry="8"/><ellipse cx="517" cy="166.77" rx="13" ry="8"/>
     </g>
     <path d="M0 0l596.25 161.65l-95.2 54.6l-596.25 -161.65Z" fill="#062b31" stroke="#22776d" stroke-width="1"/>
     <use x="11.25" y="3.05" xlink:href="#b0"></use>
@@ -461,12 +461,12 @@
 <use x="505.75" y="194.55" xlink:href="#b0"></use>
 <use x="530.6" y="189.8" xlink:href="#b0"></use>
 <use x="492.15" y="202.35" xlink:href="#b0"></use>
-<use x="517" y="197.6" xlink:href="#b0"></use>
+<use x="517" y="197.6" xlink:href="#b1"><title>2027-01-01 · 1</title></use>
   </g>
   <text x="29" y="47" font-size="23" fill="#8efde0" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="2.4">CONTRIBUTION CITY</text>
-  <text x="26" y="119" font-size="70" fill="#a4ffdf" font-weight="740" >106</text>
+  <text x="26" y="119" font-size="70" fill="#a4ffdf" font-weight="740" >107</text>
   <text x="29" y="155" font-size="23" fill="#c0e9e5" font-weight="500" >contributions in 365 days</text>
-  <text x="610" y="81" font-size="24" fill="#edfffa" font-weight="650" text-anchor="end">28 active days</text>
+  <text x="610" y="81" font-size="24" fill="#edfffa" font-weight="650" text-anchor="end">29 active days</text>
   <text x="610" y="119" font-size="23" fill="#b1e7db" font-weight="500" text-anchor="end">Peak of 12 on 5 Sept</text>
 </g>
 <rect x="1" y="1" width="638" height="424" rx="24" stroke="url(#edge)" stroke-width="2" fill="none"/>
