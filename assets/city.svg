@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="1000" height="348" viewBox="0 0 1000 348" role="img" aria-labelledby="title desc">
-<title id="title">Contribution city · @compiller25</title><desc id="desc">107 contributions on 29 days in the 365 days to 1 Jan 2027. Peak of 12 on 5 Sept. Each tower is one active day.</desc>
+<title id="title">Contribution city · @compiller25</title><desc id="desc">107 contributions on 29 days in the 365 days to 2 Jan 2027. Peak of 12 on 5 Sept. Each tower is one active day.</desc>
 <defs>
   <linearGradient id="base" x2="1" y2=".7"><stop stop-color="#04252c"/><stop offset="1" stop-color="#023e3d"/></linearGradient>
   <radialGradient id="pool" cx=".72" cy=".42" r=".61"><stop stop-color="#08c19b" stop-opacity=".22"/><stop offset="1" stop-color="#023044" stop-opacity="0"/></radialGradient>
@@ -107,7 +107,6 @@
 <use x="-4.7" y="21.7" xlink:href="#b0"></use>
 <use x="20.15" y="16.95" xlink:href="#b0"></use>
 <use x="45" y="12.2" xlink:href="#b0"></use>
-<use x="-68" y="39" xlink:href="#b0"></use>
 <use x="-43.15" y="34.25" xlink:href="#b0"></use>
 <use x="-18.3" y="29.5" xlink:href="#b0"></use>
 <use x="6.55" y="24.75" xlink:href="#b0"></use>
@@ -462,6 +461,7 @@
 <use x="530.6" y="189.8" xlink:href="#b0"></use>
 <use x="492.15" y="202.35" xlink:href="#b0"></use>
 <use x="517" y="197.6" xlink:href="#b1"><title>2027-01-01 · 1</title></use>
+<use x="503.4" y="205.4" xlink:href="#b0"></use>
   </g>
   <text x="37" y="54" font-size="20" fill="#8efde0" font-weight="700" font-family="ui-monospace, 'SFMono-Regular', Consolas, 'Liberation Mono', monospace" letter-spacing="2.4">CONTRIBUTION CITY</text>
   <text x="34" y="134" font-size="77" fill="#a6ffdf" font-weight="750" >107</text>
